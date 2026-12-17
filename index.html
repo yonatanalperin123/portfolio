@@ -538,6 +538,7 @@
             position: fixed;
             inset: 0;
             overflow-y: auto;
+            overflow-x: hidden;   /* never let a wide line make the panel pan sideways */
             background: var(--bg);
             z-index: 300;
             opacity: 0;
@@ -564,6 +565,7 @@
             margin-bottom: clamp(2.5rem, 6vw, 5rem);
             padding-block: .08em;
         }
+        .specimen-alphabet, .specimen-numbers, .specimen-punct { overflow-wrap: anywhere; }
         .specimen-alphabet { font-size: clamp(1.5rem, 4vw, 4rem); font-variation-settings: "wght" 280; line-height: 1.55; letter-spacing: .05em; opacity: 1; margin-bottom: 2rem; }
         .specimen-numbers { font-size: clamp(1.2rem, 3vw, 3rem); font-variation-settings: "wght" 280; line-height: 1.5; letter-spacing: .08em; opacity: 1; }
 
